@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+
+models/chatbot_model.h5
+
+.ipynb_checkpoints/
